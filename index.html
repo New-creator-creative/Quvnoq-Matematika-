@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#ff72a7">
+
+    <title>Quvnoq Matematika</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="app">
+
+    <!-- ================= HOME ================= -->
+
+    <section id="homeScreen" class="screen">
+
+        <div class="cloud cloud1">☁️</div>
+        <div class="cloud cloud2">☁️</div>
+
+        <div id="homeCharacter" class="home-character">
+            🐰
+        </div>
+
+        <h1 class="game-title">
+            🧮<br>
+            Quvnoq<br>
+            Matematika 🎉
+        </h1>
+
+        <p class="subtitle">
+            O‘ynab matematika o‘rganamiz! 🌈
+        </p>
+
+        <div class="home-score">
+            ⭐ <span id="homeScore">0</span>
+        </div>
+
+        <button id="playButton" class="big-button play">
+            ▶️ O‘YNASH
+        </button>
+
+        <div class="home-buttons">
+
+            <button id="shopButton" class="small-button">
+                🛍️
+                <span>Do‘kon</span>
+            </button>
+
+            <button id="inventoryButton" class="small-button">
+                🎒
+                <span>Sovrinlarim</span>
+            </button>
+
+            <button id="levelsButton" class="small-button">
+                🏆
+                <span>Bosqichlar</span>
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= GAME ================= -->
+
+    <section id="gameScreen" class="screen hidden">
+
+        <header class="game-header">
+
+            <button id="backHomeButton" class="icon-button">
+                🏠
+            </button>
+
+            <div class="level-display">
+                Bosqich
+                <strong id="levelNumber">1</strong>/5
+            </div>
+
+            <div class="score-display">
+                ⭐ <span id="gameScore">0</span>
+            </div>
+
+        </header>
+
+
+        <div class="progress-area">
+
+            <div class="progress-text">
+                Savol
+                <span id="questionNumber">1</span>/10
+            </div>
+
+            <div class="progress-bar">
+                <div id="progressFill"></div>
+            </div>
+
+        </div>
+
+
+        <div id="gameCharacter" class="game-character">
+            🐰
+        </div>
+
+
+        <div class="question-card">
+
+            <div class="question-help">
+                😊 Misolni yech!
+            </div>
+
+            <div id="question" class="question">
+                2 + 3 = ?
+            </div>
+
+        </div>
+
+
+        <div id="gameMessage" class="game-message">
+            Javobni tanla 👇
+        </div>
+
+
+        <div id="answers" class="answers"></div>
+
+
+        <button id="nextButton"
+                class="big-button next hidden">
+
+            Keyingi savol ➡️
+
+        </button>
+
+    </section>
+
+
+    <!-- ================= SHOP ================= -->
+
+    <section id="shopScreen" class="screen hidden">
+
+        <header class="page-header">
+
+            <button class="icon-button backButton">
+                ←
+            </button>
+
+            <h2>🛍️ Quvnoq Do‘kon</h2>
+
+            <div class="coins">
+                ⭐ <span id="shopScore">0</span>
+            </div>
+
+        </header>
+
+        <p class="page-description">
+            Ballaringga sovrinlar ol! 🎁
+        </p>
+
+
+        <div class="shop-grid">
+
+            <div class="shop-item">
+
+                <div class="shop-icon">🚗</div>
+
+                <h3>Qizil mashina</h3>
+
+                <p>⭐ 50</p>
+
+                <button class="buyButton"
+                        data-item="car"
+                        data-price="50">
+                    Sotib olish
+                </button>
+
+            </div>
+
+
+            <div class="shop-item">
+
+                <div class="shop-icon">🐱</div>
+
+                <h3>Quvnoq mushuk</h3>
+
+                <p>⭐ 100</p>
+
+                <button class="buyButton"
+                        data-item="cat"
+                        data-price="100">
+                    Sotib olish
+                </button>
+
+            </div>
+
+
+            <div class="shop-item">
+
+                <div class="shop-icon">🚀</div>
+
+                <h3>Raketa</h3>
+
+                <p>⭐ 200</p>
+
+                <button class="buyButton"
+                        data-item="rocket"
+                        data-price="200">
+                    Sotib olish
+                </button>
+
+            </div>
+
+
+            <div class="shop-item">
+
+                <div class="shop-icon">🌈</div>
+
+                <h3>Kamalak fon</h3>
+
+                <p>⭐ 300</p>
+
+                <button class="buyButton"
+                        data-item="rainbow"
+                        data-price="300">
+                    Sotib olish
+                </button>
+
+            </div>
+
+
+            <div class="shop-item">
+
+                <div class="shop-icon">🦄</div>
+
+                <h3>Sehrli qahramon</h3>
+
+                <p>⭐ 500</p>
+
+                <button class="buyButton"
+                        data-item="unicorn"
+                        data-price="500">
+                    Sotib olish
+                </button>
+
+            </div>
+
+
+            <div class="shop-item">
+
+                <div class="shop-icon">👑</div>
+
+                <h3>Matematika qiroli</h3>
+
+                <p>⭐ 1000</p>
+
+                <button class="buyButton"
+                        data-item="king"
+                        data-price="1000">
+                    Sotib olish
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= INVENTORY ================= -->
+
+    <section id="inventoryScreen" class="screen hidden">
+
+        <header class="page-header">
+
+            <button class="icon-button backButton">
+                ←
+            </button>
+
+            <h2>🎒 Sovrinlarim</h2>
+
+            <div></div>
+
+        </header>
+
+
+        <p class="page-description">
+            Olingan sovrinni jihozla! ✨
+        </p>
+
+
+        <div id="inventoryGrid"
+             class="inventory-grid">
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= LEVELS ================= -->
+
+    <section id="levelsScreen" class="screen hidden">
+
+        <header class="page-header">
+
+            <button class="icon-button backButton">
+                ←
+            </button>
+
+            <h2>🏆 Bosqichlar</h2>
+
+            <div></div>
+
+        </header>
+
+
+        <div class="levels-list">
+
+            <div class="level-card"
+                 data-level="1">
+
+                <span>🌱</span>
+
+                <div>
+                    <b>1-bosqich</b>
+                    <small>Kichkina matematik</small>
+                </div>
+
+                <strong>🔓</strong>
+
+            </div>
+
+
+            <div class="level-card"
+                 data-level="2">
+
+                <span>🌟</span>
+
+                <div>
+                    <b>2-bosqich</b>
+                    <small>Tezkor matematik</small>
+                </div>
+
+                <strong>🔒</strong>
+
+            </div>
+
+
+            <div class="level-card"
+                 data-level="3">
+
+                <span>🚗</span>
+
+                <div>
+                    <b>3-bosqich</b>
+                    <small>Matematika do‘sti</small>
+                </div>
+
+                <strong>🔒</strong>
+
+            </div>
+
+
+            <div class="level-card"
+                 data-level="4">
+
+                <span>🚀</span>
+
+                <div>
+                    <b>4-bosqich</b>
+                    <small>Bilimdon matematik</small>
+                </div>
+
+                <strong>🔒</strong>
+
+            </div>
+
+
+            <div class="level-card"
+                 data-level="5">
+
+                <span>👑</span>
+
+                <div>
+                    <b>5-bosqich</b>
+                    <small>Matematika qahramoni</small>
+                </div>
+
+                <strong>🔒</strong>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
